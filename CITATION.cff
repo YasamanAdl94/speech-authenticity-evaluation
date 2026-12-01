@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If this software supports your work, please cite the repository."
+title: "Speech Authenticity Evaluation"
+type: software
+authors:
+  - family-names: "Ahmadiadli"
+    given-names: "Yasmin"
+version: 0.1.0
+date-released: 2026-12-01
+url: "https://github.com/YasamanAdl94/speech-authenticity-evaluation"
+license: MIT
+
